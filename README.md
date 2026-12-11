@@ -1,28 +1,12 @@
- 👋 Hi, I’m @yuzhishuo
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="nameplate/banner/dark.svg"><img src="nameplate/banner/light.svg" alt="Yuzhi. Network R&D engineer, building systems and tools." width="100%"></picture>
+</p>
 
-计算机届的小字辈
+<p align="center">
+  <a href="https://github.com/yuzhishuo"><picture><source media="(prefers-color-scheme: dark)" srcset="nameplate/banner/links/0-dark.svg"><img src="nameplate/banner/links/0-light.svg" alt="GitHub"></picture></a>
+  <a href="https://yimin.niunai.ltd"><picture><source media="(prefers-color-scheme: dark)" srcset="nameplate/banner/links/1-dark.svg"><img src="nameplate/banner/links/1-light.svg" alt="Blog"></picture></a>
+  <a href="https://yuzhishuo.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="nameplate/banner/links/2-dark.svg"><img src="nameplate/banner/links/2-light.svg" alt="Pages"></picture></a>
+  <a href="mailto:aoumeior@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="nameplate/banner/links/3-dark.svg"><img src="nameplate/banner/links/3-light.svg" alt="Email"></picture></a>
+</p>
 
-计算机网络研发工程师
-
-计算机网络推荐书单
-
-[面向模式的软件架构. 第2卷](https://book.douban.com/subject/25755594/)
-
-[TCP/IP详解 卷2：实现](https://book.douban.com/subject/1087767/)
-
-[C++并发编程实战（第2版）](https://book.douban.com/subject/35653912/)
-
-[UNIX网络编程 卷1：套接字联网API（第3版）](https://book.douban.com/subject/26434583/)
-
-[TCP/IP高效编程](https://book.douban.com/subject/6058986/)
-
-[Linux多线程服务端编程](https://book.douban.com/subject/20471211/)
-
-<!---
-yuzhishuo/yuzhishuo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center"><sub>A new design every hour, from <a href="https://github.com/federicobrancasi/nameplate">nameplate</a>.</sub></p>

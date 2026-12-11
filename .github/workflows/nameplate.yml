@@ -1,0 +1,25 @@
+name: nameplate
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"   # a new banner every hour
+permissions:
+  contents: write
+jobs:
+  banners:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: federicobrancasi/nameplate@v1
+        with:
+          name: Yuzhi
+          role: Network R&D engineer, building *systems and tools*.
+          before: Exploring io_uring, embedded, and open source.
+          website: yimin.niunai.ltd
+          links: |
+            GitHub | https://github.com/yuzhishuo
+            Blog | https://yimin.niunai.ltd
+            Pages | https://yuzhishuo.github.io
+            Email | mailto:aoumeior@outlook.com
+          designs: epicycles, lattice, plotter, typing, ink-bloom, chrome, liquid-light, glyphs
+          rotate: true
