@@ -1,0 +1,279 @@
+{
+  "generator": "nameplate",
+  "version": "d3dba11433bf",
+  "name": "Yuzhi",
+  "role": "Network R&D engineer, building *systems and tools*.",
+  "before": "Exploring io_uring, embedded, and open source.",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/yuzhishuo",
+      "kind": "github"
+    },
+    {
+      "label": "Blog",
+      "url": "https://yimin.niunai.ltd",
+      "kind": "website"
+    },
+    {
+      "label": "Pages",
+      "url": "https://yuzhishuo.github.io",
+      "kind": "website"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:aoumeior@outlook.com",
+      "kind": "email"
+    }
+  ],
+  "banners": [
+    {
+      "design": "chrome",
+      "title": "Chrome",
+      "dark": "chrome/dark.svg",
+      "light": "chrome/light.svg",
+      "width": 846,
+      "height": 460.82,
+      "fluid": false,
+      "bytes": {
+        "dark": 2846430,
+        "light": 2989946
+      },
+      "links": [
+        {
+          "dark": "chrome/links/0-dark.svg",
+          "light": "chrome/links/0-light.svg"
+        },
+        {
+          "dark": "chrome/links/1-dark.svg",
+          "light": "chrome/links/1-light.svg"
+        },
+        {
+          "dark": "chrome/links/2-dark.svg",
+          "light": "chrome/links/2-light.svg"
+        },
+        {
+          "dark": "chrome/links/3-dark.svg",
+          "light": "chrome/links/3-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "epicycles",
+      "title": "Epicycles",
+      "dark": "epicycles/dark.svg",
+      "light": "epicycles/light.svg",
+      "width": 846,
+      "height": 483,
+      "fluid": false,
+      "bytes": {
+        "dark": 250634,
+        "light": 250634
+      },
+      "links": [
+        {
+          "dark": "epicycles/links/0-dark.svg",
+          "light": "epicycles/links/0-light.svg"
+        },
+        {
+          "dark": "epicycles/links/1-dark.svg",
+          "light": "epicycles/links/1-light.svg"
+        },
+        {
+          "dark": "epicycles/links/2-dark.svg",
+          "light": "epicycles/links/2-light.svg"
+        },
+        {
+          "dark": "epicycles/links/3-dark.svg",
+          "light": "epicycles/links/3-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "glyphs",
+      "title": "Glyphs",
+      "dark": "glyphs/dark.svg",
+      "light": "glyphs/light.svg",
+      "width": 1692,
+      "height": 730,
+      "fluid": false,
+      "bytes": {
+        "dark": 1442464,
+        "light": 1440601
+      },
+      "links": [
+        {
+          "dark": "glyphs/links/0-dark.svg",
+          "light": "glyphs/links/0-light.svg"
+        },
+        {
+          "dark": "glyphs/links/1-dark.svg",
+          "light": "glyphs/links/1-light.svg"
+        },
+        {
+          "dark": "glyphs/links/2-dark.svg",
+          "light": "glyphs/links/2-light.svg"
+        },
+        {
+          "dark": "glyphs/links/3-dark.svg",
+          "light": "glyphs/links/3-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "ink-bloom",
+      "title": "Ink Bloom",
+      "dark": "ink-bloom/dark.svg",
+      "light": "ink-bloom/light.svg",
+      "width": null,
+      "height": 380,
+      "fluid": true,
+      "bytes": {
+        "dark": 2692242,
+        "light": 2734478
+      },
+      "links": [
+        {
+          "dark": "ink-bloom/links/0-dark.svg",
+          "light": "ink-bloom/links/0-light.svg"
+        },
+        {
+          "dark": "ink-bloom/links/1-dark.svg",
+          "light": "ink-bloom/links/1-light.svg"
+        },
+        {
+          "dark": "ink-bloom/links/2-dark.svg",
+          "light": "ink-bloom/links/2-light.svg"
+        },
+        {
+          "dark": "ink-bloom/links/3-dark.svg",
+          "light": "ink-bloom/links/3-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "lattice",
+      "title": "One Thread · Lattice",
+      "dark": "lattice/dark.svg",
+      "light": "lattice/light.svg",
+      "width": 846,
+      "height": 354,
+      "fluid": false,
+      "bytes": {
+        "dark": 150997,
+        "light": 150999
+      },
+      "links": [
+        {
+          "dark": "lattice/links/0-dark.svg",
+          "light": "lattice/links/0-light.svg"
+        },
+        {
+          "dark": "lattice/links/1-dark.svg",
+          "light": "lattice/links/1-light.svg"
+        },
+        {
+          "dark": "lattice/links/2-dark.svg",
+          "light": "lattice/links/2-light.svg"
+        },
+        {
+          "dark": "lattice/links/3-dark.svg",
+          "light": "lattice/links/3-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "liquid-light",
+      "title": "Liquid Light",
+      "dark": "liquid-light/dark.svg",
+      "light": "liquid-light/light.svg",
+      "width": 846,
+      "height": 323,
+      "fluid": false,
+      "bytes": {
+        "dark": 2481468,
+        "light": 2211422
+      },
+      "links": [
+        {
+          "dark": "liquid-light/links/0-dark.svg",
+          "light": "liquid-light/links/0-light.svg"
+        },
+        {
+          "dark": "liquid-light/links/1-dark.svg",
+          "light": "liquid-light/links/1-light.svg"
+        },
+        {
+          "dark": "liquid-light/links/2-dark.svg",
+          "light": "liquid-light/links/2-light.svg"
+        },
+        {
+          "dark": "liquid-light/links/3-dark.svg",
+          "light": "liquid-light/links/3-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "plotter",
+      "title": "Sheet 1 of 1 · Plotter",
+      "dark": "plotter/dark.svg",
+      "light": "plotter/light.svg",
+      "width": 860,
+      "height": 462,
+      "fluid": false,
+      "bytes": {
+        "dark": 151492,
+        "light": 113265
+      },
+      "links": [
+        {
+          "dark": "plotter/links/0-dark.svg",
+          "light": "plotter/links/0-light.svg"
+        },
+        {
+          "dark": "plotter/links/1-dark.svg",
+          "light": "plotter/links/1-light.svg"
+        },
+        {
+          "dark": "plotter/links/2-dark.svg",
+          "light": "plotter/links/2-light.svg"
+        },
+        {
+          "dark": "plotter/links/3-dark.svg",
+          "light": "plotter/links/3-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "typing",
+      "title": "Typing…",
+      "dark": "typing/dark.svg",
+      "light": "typing/light.svg",
+      "width": null,
+      "height": 490,
+      "fluid": true,
+      "bytes": {
+        "dark": 79735,
+        "light": 79736
+      },
+      "links": [
+        {
+          "dark": "typing/links/0-dark.svg",
+          "light": "typing/links/0-light.svg"
+        },
+        {
+          "dark": "typing/links/1-dark.svg",
+          "light": "typing/links/1-light.svg"
+        },
+        {
+          "dark": "typing/links/2-dark.svg",
+          "light": "typing/links/2-light.svg"
+        },
+        {
+          "dark": "typing/links/3-dark.svg",
+          "light": "typing/links/3-light.svg"
+        }
+      ]
+    }
+  ]
+}
