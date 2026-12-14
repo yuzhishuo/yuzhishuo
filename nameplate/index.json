@@ -1,6 +1,6 @@
 {
   "generator": "nameplate",
-  "version": "91a8c6bda6f4",
+  "version": "6844ec78f07d",
   "name": "Yuzhi",
   "role": "Network R&D engineer, building *systems and tools*.",
   "before": "Exploring io_uring, embedded, and open source.",
@@ -64,11 +64,11 @@
       "dark": "epicycles/dark.svg",
       "light": "epicycles/light.svg",
       "width": 846,
-      "height": 483,
+      "height": 484,
       "fluid": false,
       "bytes": {
-        "dark": 425851,
-        "light": 425851
+        "dark": 315639,
+        "light": 315639
       },
       "links": [
         {
