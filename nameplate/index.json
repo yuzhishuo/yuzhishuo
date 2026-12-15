@@ -1,6 +1,6 @@
 {
   "generator": "nameplate",
-  "version": "6844ec78f07d",
+  "version": "87ba27eb5aba",
   "name": "Yuzhi",
   "role": "Network R&D engineer, building *systems and tools*.",
   "before": "Exploring io_uring, embedded, and open source.",
@@ -222,8 +222,8 @@
       "height": 462,
       "fluid": false,
       "bytes": {
-        "dark": 151492,
-        "light": 113265
+        "dark": 135977,
+        "light": 97750
       },
       "links": [
         {
